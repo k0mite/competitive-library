@@ -1,7 +1,8 @@
 /*
  * LCA (Lowest Common Ancestor)
  * Source:
- * 
+ * https://github.com/k0mite/competitive-library/blob/main/library/tree/lcp.cpp
+ *
  * Verified:
  * https://judge.yosupo.jp/submission/428910
  *
